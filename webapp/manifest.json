@@ -1,0 +1,23 @@
+ {
+  "sap.app": {
+    "id": "demo.mock.mocky",
+    "type": "application",
+    "title": "Mock Demo"
+  },
+
+  "sap.ui5": {
+
+    "rootView": {
+      "viewName": "demo.mock.mocky.view.Main",
+      "type": "XML",
+      "async": true
+    },
+
+    "dependencies": {
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {}
+      }
+    }
+  }
+}
